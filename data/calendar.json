@@ -1,56 +1,11 @@
 {
-  "generated": "2026-11-15",
+  "generated": "2026-12-01",
   "months": [
-    "2026-11",
     "2026-12",
-    "2027-01"
+    "2027-01",
+    "2027-02"
   ],
   "events": [
-    {
-      "date": "2026-11-03",
-      "time": "12:30",
-      "country": "au",
-      "flag": "🇦🇺",
-      "type": "rate",
-      "label": "RBA 政策金利発表",
-      "source": "official"
-    },
-    {
-      "date": "2026-11-05",
-      "time": "21:00",
-      "country": "gb",
-      "flag": "🇬🇧",
-      "type": "rate",
-      "label": "BoE 政策金利発表",
-      "source": "official"
-    },
-    {
-      "date": "2026-11-06",
-      "time": "22:30",
-      "country": "us",
-      "flag": "🇺🇸",
-      "type": "unemp",
-      "label": "雇用統計（失業率）",
-      "source": "FRED"
-    },
-    {
-      "date": "2026-11-10",
-      "time": "22:30",
-      "country": "us",
-      "flag": "🇺🇸",
-      "type": "cpi",
-      "label": "CPI",
-      "source": "FRED"
-    },
-    {
-      "date": "2026-11-13",
-      "time": "22:30",
-      "country": "us",
-      "flag": "🇺🇸",
-      "type": "ppi",
-      "label": "PPI",
-      "source": "FRED"
-    },
     {
       "date": "2026-12-04",
       "time": "22:30",
